@@ -1,0 +1,200 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  font-size: 12px;
+
+}
+
+.nav {
+    margin: 0;
+    padding: 10px;
+  background-color: antiquewhite;
+  color: blue; 
+   text-align: left;
+   display: flex;
+   gap: 1.5em;
+  }
+  img{
+    border-radius: 50px;
+  }
+
+.nav_1{
+    text-align: right;
+  }
+
+.nav_bar {
+  color: rgb(255, 196, 198);
+}
+h1 {
+  color: blue;
+  text-align: center;
+}
+h2{
+    text-align: center;
+    background-color: antiquewhite;
+    margin: 10px;
+    padding: 10px;
+}
+.image{
+    
+    height: 400px;
+}
+
+.login-container {
+   width: 400px;
+   height: 350px;
+   /* margin: 350px auto; */
+   /* padding: 25px;   */
+  background: #fff;
+  border-radius: 30px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1); 
+  display: grid;
+}
+
+.login-container input,
+.login-container button {
+
+   margin-top: 10px;  
+  justify-content: center;
+  height: 50px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+#loginbtn {
+  background:blue; 
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 30px;
+  height: 50px;
+  text-align: center;
+}
+
+.footer {
+  margin: 0;
+  padding: 0;
+  background-color: antiquewhite;
+  text-align: center;
+  height: 30px;
+  justify-content: center;
+  font-size: 15px;
+
+}
+
+.login_page{
+    display: flex;
+    gap: 1.5rem;
+    justify-content:center;
+    /* height: 400px; */
+
+}
+
+/*Toast Styles */
+#toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.toast {
+  min-width: 260px;
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  color: #fff;
+  border-radius: 6px;
+  opacity: 0;
+  transform: translateX(100%);
+  animation: slideIn 0.4s forwards;
+}
+
+.toast.success {
+  background-color: #28a745;
+}
+
+.toast.error {
+  background-color: #dc3545;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+#logoutBtn{
+  justify-content:baseline;
+  font-size: 12px;
+  border-radius :none;
+  height:40px;
+  width: 150px;
+  margin: 10px;
+}
+
+#logoutBtn:hover{
+  background-color:antiquewhite;
+}
+	.sidebar {
+    
+			width: 200px;
+			height: 100vh;
+			background-color:darkgray;
+			color:black;
+			box-sizing: border-box;
+			position: fixed;
+       box-shadow: 0 0 12px rgba(0,0,0,0.1); 
+		}
+    .sidebar a {
+			display: block;
+			color:black;
+			text-decoration: none;
+			padding: 10px;
+			margin-bottom: 10px;
+			transition: background-color 0.3s;
+		}
+    .sidebar a:hover {
+			background-color:blue;
+		}
+#loggedInUser{
+  text-align: center;
+}
+.btn-sidebar{
+  margin: 20px;
+}
+
+.content-container {
+   width: 200px;
+   height: 100px;
+  background: #fff;
+  border-radius: 30px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1); 
+  display: grid;
+  gap: 3px;
+  justify-content: center;
+  text-align: center;
+  margin: 30px;
+}
+.content{
+  display: flex;
+  text-align:right;
+  justify-content:center;
+}
+.content-container{
+  font-size:12px;
+  font-weight: bold;
+}
+
+#loginBtn{
+
+  background-color:blue;
+}
+
